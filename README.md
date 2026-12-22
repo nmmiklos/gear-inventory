@@ -1,6 +1,17 @@
 # Gear Inventory
 
-Keep track of your equipment, where it is, how you acquired it, and what has happened to it. Gear Inventory is a small, self-hosted web application with a Python backend and a SQLite database. It runs in Docker, on TrueNAS SCALE Apps, or directly with Python.
+![Python 3.12+](https://img.shields.io/badge/Python%203.12%2B-3776AB?style=flat-square&logo=python&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white) ![EN / HU](https://img.shields.io/badge/EN%20%2F%20HU-536471?style=flat-square)
+
+**Your equipment, organized. Your data, under your control.**
+
+A self-hosted equipment inventory for tracking devices, condition, ownership, locations, purchases, repairs and attachments.
+
+[Quickstart](#start-with-docker-compose) · [Features](#what-you-can-do) · [Backups](#backups-and-restore) · [Development](#development-and-tests) · [Magyar](#magyar-útmutató)
+
+> [!NOTE]
+> Designed for personal use on a trusted network. Read the authentication and deployment guidance below before exposing the application.
+
+Runs in Docker, on TrueNAS SCALE Apps, or directly with Python, backed by a local SQLite database.
 
 **English is the default interface language.** Use the language selector to switch to **Magyar**. Your choice is remembered in that browser, including on the sign-in screen. Item names, locations, notes and other text you enter stay as you wrote them.
 
